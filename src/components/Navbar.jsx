@@ -49,7 +49,7 @@ export default function Navbar() {
               <Film size={18} className="text-white" />
             </div>
             <span className="text-xl font-black tracking-tight text-white">
-              CINE<span className="text-accent-red">MAX</span>
+              BRU<span className="text-accent-red">NO</span>
             </span>
           </Link>
 
